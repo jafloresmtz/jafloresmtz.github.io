@@ -30,7 +30,7 @@ window.PAGINA = {
     titulo: 'Ponte a Prueba · 7 libros PERITUS',
     texto: '360 retos por libro para medir lo que sabes, de principiante a experto.',
     // Cuando tengas tu página de autor de Amazon (Author Central), pégala aquí.
-    url: 'https://www.amazon.com.mx/s?k=PERITUS+Ponte+a+Prueba+Desaf%C3%ADo',
+    url: 'https://www.amazon.com/stores/author/B0HVV9HMYK',
   },
 
   libros: {
@@ -41,11 +41,11 @@ window.PAGINA = {
     lista: [
       { titulo: 'Marketing Digital', completo: 'Desafío Marketing Digital', portada: 'img/libros/marketing-digital.jpg', url: 'https://www.amazon.com/dp/B0HV9PJ8KG', visible: true },
       { titulo: 'Desarrollo Web', completo: 'Desafío Desarrollo Web', portada: 'img/libros/desarrollo-web.jpg', url: 'https://www.amazon.com/dp/B0HVB2JQ1F', visible: true },
-      { titulo: 'Apps Móviles', completo: 'Desafío Desarrollo de Aplicaciones Móviles', portada: 'img/libros/aplicaciones-moviles.jpg', url: '', visible: true },
-      { titulo: 'Videojuegos', completo: 'Desafío Desarrollo de Videojuegos', portada: 'img/libros/videojuegos.jpg', url: '', visible: true },
-      { titulo: 'Hacking Ético', completo: 'Desafío Hacking Ético', portada: 'img/libros/hacking-etico.jpg', url: '', visible: true },
-      { titulo: 'Inteligencia Artificial', completo: 'Desafío Inteligencia Artificial', portada: 'img/libros/inteligencia-artificial.jpg', url: '', visible: true },
-      { titulo: 'Diseño Gráfico', completo: 'Desafío Diseño Gráfico', portada: 'img/libros/diseno-grafico.jpg', url: '', visible: true },
+      { titulo: 'Apps Móviles', completo: 'Desafío Desarrollo de Aplicaciones Móviles', portada: 'img/libros/aplicaciones-moviles.jpg', url: 'https://www.amazon.com/stores/author/B0HVV9HMYK', visible: true },
+      { titulo: 'Videojuegos', completo: 'Desafío Desarrollo de Videojuegos', portada: 'img/libros/videojuegos.jpg', url: 'https://www.amazon.com/stores/author/B0HVV9HMYK', visible: true },
+      { titulo: 'Hacking Ético', completo: 'Desafío Hacking Ético', portada: 'img/libros/hacking-etico.jpg', url: 'https://www.amazon.com/stores/author/B0HVV9HMYK', visible: true },
+      { titulo: 'Inteligencia Artificial', completo: 'Desafío Inteligencia Artificial', portada: 'img/libros/inteligencia-artificial.jpg', url: 'https://www.amazon.com/stores/author/B0HVV9HMYK', visible: true },
+      { titulo: 'Diseño Gráfico', completo: 'Desafío Diseño Gráfico', portada: 'img/libros/diseno-grafico.jpg', url: 'https://www.amazon.com/stores/author/B0HVV9HMYK', visible: true },
     ],
   },
 
