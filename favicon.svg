@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- BóvedaJA: badge de la familia jafloresmtz con la puerta de una bóveda -->
+  <defs>
+    <filter id="brillo" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="1.2" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect x="1.5" y="1.5" width="61" height="61" rx="16" fill="#0A0D12" stroke="#E8B64C" stroke-width="1.5"/>
+  <g filter="url(#brillo)" fill="none" stroke="#19E08A" stroke-linecap="round" stroke-linejoin="round">
+    <!-- puerta de la bóveda -->
+    <rect x="14" y="13" width="38" height="38" rx="6" stroke-width="3"/>
+    <!-- bisagras -->
+    <path d="M10.5 21v6M10.5 37v6" stroke-width="3.2"/>
+    <!-- volante de la cerradura -->
+    <circle cx="33" cy="32" r="8" stroke-width="2.6"/>
+    <path d="M33 32V19.5M33 32l10.8 6.2M33 32l-10.8 6.2" stroke-width="2.6"/>
+    <g fill="#19E08A" stroke="none">
+      <circle cx="33" cy="19.5" r="2.4"/>
+      <circle cx="43.8" cy="38.2" r="2.4"/>
+      <circle cx="22.2" cy="38.2" r="2.4"/>
+      <circle cx="33" cy="32" r="2.6"/>
+    </g>
+  </g>
+</svg>
