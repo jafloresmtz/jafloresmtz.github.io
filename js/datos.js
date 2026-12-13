@@ -80,9 +80,9 @@ window.PAGINA = {
     // Texto de la etiqueta cuando aún no hay enlace. Déjalo en '' para no mostrar ninguna.
     sinEnlace: '',
     lista: [
-      // icono: 'chispa' o 'codigo' (o la ruta de una imagen, por ejemplo 'img/ebooks/claude-ai.jpg')
-      { nombre: 'Claude AI desde Cero', texto: 'La guía definitiva para multiplicar tu productividad con Claude.', icono: 'chispa', url: 'https://go.hotmart.com/L106105618N', visible: true },
-      { nombre: 'Vibe Coding 2026', texto: 'Construye aplicaciones con inteligencia artificial sin saber programar.', icono: 'codigo', url: 'https://go.hotmart.com/V106105738F', visible: true },
+      // Con "portada" se muestran como portadas (igual que los ebooks de ciberseguridad).
+      { titulo: 'Claude AI desde Cero', tema: 'Multiplica tu productividad con Claude', portada: 'img/ebooks/claude-ai-desde-cero.jpg', url: 'https://go.hotmart.com/L106105618N', visible: true },
+      { titulo: 'Vibe Coding 2026', tema: 'Crea apps con IA sin saber programar', portada: 'img/ebooks/vibe-coding-2026.jpg', url: 'https://go.hotmart.com/V106105738F', visible: true },
     ],
   },
 

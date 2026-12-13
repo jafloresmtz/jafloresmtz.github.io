@@ -249,7 +249,19 @@
     });
     s.appendChild(cont);
   }
-  tarjetas(D.ebooksIA, 'ls ebooks/ia/', 'chispa');
+  const EI = D.ebooksIA;
+  if (EI && visibles(EI.lista || []).some((b) => b.portada)) {
+    rejillaPortadas(EI, {
+      comando: 'ls ebooks/ia/',
+      proporcion: '400 / 566',
+      boton: EI.boton || 'Comprar en Hotmart',
+      etiqueta: 'Guía práctica',
+      url: (b) => b.url,
+      sub: (b) => b.tema,
+    });
+  } else {
+    tarjetas(EI, 'ls ebooks/ia/', 'chispa');
+  }
   tarjetas(D.proyectos, 'ls proyectos/', 'web');
   tarjetas(D.apps, 'ls apps/', 'movil');
 
