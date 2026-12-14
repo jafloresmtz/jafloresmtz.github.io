@@ -54,7 +54,7 @@
   const barra = animar(el('div', 'barra'));
   const logo = el('span', 'logo-app');
   const logoImg = el('img');
-  logoImg.src = 'favicon.svg';
+  logoImg.src = 'icono-512.png';
   logoImg.alt = '';
   logoImg.width = 34; logoImg.height = 34;
   logo.appendChild(logoImg);
