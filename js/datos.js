@@ -41,8 +41,8 @@ window.PAGINA = {
     lista: [
       { titulo: 'Marketing Digital', completo: 'Desafío Marketing Digital', portada: 'img/libros/marketing-digital.jpg', url: 'https://www.amazon.com/dp/B0HV9PJ8KG', visible: true },
       { titulo: 'Desarrollo Web', completo: 'Desafío Desarrollo Web', portada: 'img/libros/desarrollo-web.jpg', url: 'https://www.amazon.com/dp/B0HVB2JQ1F', visible: true },
-      { titulo: 'Apps Móviles', completo: 'Desafío Desarrollo de Aplicaciones Móviles', portada: 'img/libros/aplicaciones-moviles.jpg', url: 'https://www.amazon.com/stores/author/B0HVV9HMYK', visible: true },
-      { titulo: 'Videojuegos', completo: 'Desafío Desarrollo de Videojuegos', portada: 'img/libros/videojuegos.jpg', url: 'https://www.amazon.com/stores/author/B0HVV9HMYK', visible: true },
+      { titulo: 'Apps Móviles', completo: 'Desafío Desarrollo de Aplicaciones Móviles', portada: 'img/libros/aplicaciones-moviles.jpg', url: 'https://www.amazon.com/dp/B0HW1J7DTG', visible: true },
+      { titulo: 'Videojuegos', completo: 'Desafío Desarrollo de Videojuegos', portada: 'img/libros/videojuegos.jpg', url: 'https://www.amazon.com/dp/B0HW13T6S5', visible: true },
       { titulo: 'Hacking Ético', completo: 'Desafío Hacking Ético', portada: 'img/libros/hacking-etico.jpg', url: 'https://www.amazon.com/stores/author/B0HVV9HMYK', visible: true },
       { titulo: 'Inteligencia Artificial', completo: 'Desafío Inteligencia Artificial', portada: 'img/libros/inteligencia-artificial.jpg', url: 'https://www.amazon.com/stores/author/B0HVV9HMYK', visible: true },
       { titulo: 'Diseño Gráfico', completo: 'Desafío Diseño Gráfico', portada: 'img/libros/diseno-grafico.jpg', url: 'https://www.amazon.com/stores/author/B0HVV9HMYK', visible: true },
