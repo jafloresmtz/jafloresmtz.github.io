@@ -29,7 +29,7 @@ window.PAGINA = {
   destacado: {
     visible: true,
     etiqueta: 'Serie completa',
-    titulo: 'Ponte a Prueba · 7 libros PERITUS',
+    titulo: 'Ponte a Prueba · 6 libros PERITUS',
     texto: '360 retos por libro para medir lo que sabes, de principiante a experto.',
     // Cuando tengas tu página de autor de Amazon (Author Central), pégala aquí.
     url: 'https://www.amazon.com/stores/author/B0HVV9HMYK',
@@ -47,7 +47,8 @@ window.PAGINA = {
       { titulo: 'Videojuegos', completo: 'Desafío Desarrollo de Videojuegos', portada: 'img/libros/videojuegos.jpg', url: 'https://www.amazon.com/dp/B0HW13T6S5', visible: true },
       { titulo: 'Hacking Ético', completo: 'Desafío Hacking Ético', portada: 'img/libros/hacking-etico.jpg', url: 'https://www.amazon.com/dp/B0HX1WFWMS', visible: true },
       { titulo: 'Inteligencia Artificial', completo: 'Desafío Inteligencia Artificial', portada: 'img/libros/inteligencia-artificial.jpg', url: 'https://www.amazon.com/dp/B0HX28LJSF', visible: true },
-      { titulo: 'Diseño Gráfico', completo: 'Desafío Diseño Gráfico', portada: 'img/libros/diseno-grafico.jpg', url: 'https://www.amazon.com/stores/author/B0HVV9HMYK', visible: true },
+      // Aún no está publicado en KDP (la biblioteca muestra 6 títulos en línea). Pon visible: true y su enlace al publicarlo.
+      { titulo: 'Diseño Gráfico', completo: 'Desafío Diseño Gráfico', portada: 'img/libros/diseno-grafico.jpg', url: 'https://www.amazon.com/stores/author/B0HVV9HMYK', visible: false },
     ],
   },
 
