@@ -9,7 +9,7 @@ window.PAGINA = {
 
   perfil: {
     nombre: 'José Antonio Flores Martínez',
-    usuario: '@jafloresmtzugc',
+    usuario: '@jafloresmtz01',
     foto: 'img/autor.jpg',
     bio: 'Informático · Ciberseguridad · Autor PERITUS · Apps con IA',
     frase: 'Soluciones que te facilitan las cosas y resuelven problemas.',
@@ -17,8 +17,10 @@ window.PAGINA = {
 
   // Iconos disponibles: tiktok, instagram, youtube, facebook, whatsapp, amazon, correo, web
   redes: [
-    { red: 'tiktok', url: 'https://www.tiktok.com/@jafloresmtzugc', visible: true },
-    { red: 'instagram', url: 'https://www.instagram.com/jafloresmtzugc', visible: true },
+    { red: 'tiktok', url: 'https://www.tiktok.com/@jafloresmtz01', visible: true },
+    { red: 'instagram', url: 'https://www.instagram.com/jafloresmtz01', visible: true },
+    { red: 'youtube', url: 'https://www.youtube.com/@jafloresmtz01', visible: true },
+    { red: 'facebook', url: 'https://www.facebook.com/jafloresmtz01', visible: true },
     // Pon tu número con lada, sin espacios ni signos. Ejemplo: '5219621234567'
     { red: 'whatsapp', numero: '529613261477', mensaje: 'Hola José Antonio, vengo de tu página de enlaces.', visible: true },
   ],
